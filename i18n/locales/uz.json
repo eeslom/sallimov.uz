@@ -1,0 +1,15 @@
+{
+  "name": "Salimov Elamon",
+  "nav": {
+    "main": "Asosiy",
+    "contact": "Bog'lanish"
+  },
+  "contact": {
+    "name": "Ismingiz",
+    "message": "Xabaringiz",
+    "submit": "Yuborish",
+    "error": {
+      "min": "Kamida belgi"
+    }
+  }
+}

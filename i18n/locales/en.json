@@ -1,0 +1,15 @@
+{
+  "name": "Salimov Elamon",
+  "nav": {
+    "main": "Main",
+    "contact": "Contact"
+  },
+  "contact": {
+    "name": "Name",
+    "message": "Message",
+    "submit": "Submit",
+    "error": {
+      "min": "Min a character"
+    }
+  }
+}

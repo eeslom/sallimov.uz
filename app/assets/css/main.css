@@ -1,0 +1,17 @@
+.dark {
+  --background: theme('colors.black');
+  --primary: theme('colors.white');
+}
+
+.light {
+  --background: theme('colors.white');
+  --primary: theme('colors.black')
+}
+
+:root {
+  background-color: var(--background, theme('colors.black'));
+  color: var(--primary, theme('colors.white'));
+  --accent: theme('colors.cyan.600');
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
