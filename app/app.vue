@@ -4,7 +4,13 @@ const route = useRoute()
 const isAdmin = computed(() => route.path === '/admin' || route.path.startsWith('/admin/'))
 
 useHead({
-  title: () => (route.meta.title as string) || '',
+  title: () => (route.meta.title as string) || $t('name'),
+  meta: [
+    {
+      name: 'description',
+      content: $t('description'),
+    },
+  ],
   bodyAttrs: {
     class: 'font-sans',
   },

@@ -11,7 +11,7 @@ export default defineEventHandler(async (event) => {
     method: 'POST',
     body: {
       text: message,
-      chat_id: 5820590165,
+      chat_id: 7377076860,
     },
   })
   return { ok: res.ok }
